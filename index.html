@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fit Bharat - Your Personal Fitness Tracker</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        header h1 {
+            font-size: 2.5em;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.2em;
+            color: #666;
+        }
+        .content {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        .feature {
+            text-align: center;
+            padding: 20px;
+        }
+        .feature-icon {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+        .feature h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        .cta {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 40px;
+            border-top: 2px solid #eee;
+        }
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin: 10px;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background: #5568d3;
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 2px solid #eee;
+            color: #666;
+        }
+        footer a {
+            color: #667eea;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Fit Bharat</h1>
+            <p>Your Personal Fitness Tracker</p>
+        </header>
+
+        <div class="content">
+            <h2 style="text-align: center; color: #333; margin-bottom: 30px;">Track Your Fitness Journey</h2>
+            
+            <p style="text-align: center; font-size: 1.1em; color: #666; margin-bottom: 40px;">
+                Fit Bharat helps you track your daily steps, monitor your activity trends, and achieve your fitness goals with ease.
+            </p>
+
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">👣</div>
+                    <h3>Step Tracking</h3>
+                    <p>Accurately track your daily steps with Google Fit integration</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">📊</div>
+                    <h3>Activity Trends</h3>
+                    <p>View your weekly and monthly activity trends</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Personalized Goals</h3>
+                    <p>Set and achieve your fitness goals</p>
+                </div>
+            </div>
+
+            <div class="cta">
+                <h3 style="margin-bottom: 20px; color: #333;">Download Now</h3>
+                <a href="https://play.google.com/store/apps/details?id=com.app.steptracker" class="btn">Get on Google Play</a>
+                <a href="https://apps.apple.com/app/fit-bharat" class="btn">Get on App Store</a>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 Fit Bharat. All rights reserved.</p>
+            <p style="margin-top: 15px;">
+                <a href="https://sites.google.com/view/fit-bharat/home">Privacy Policy</a>
+                <a href="https://sites.google.com/view/fit-bharat/home">Terms of Service</a>
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
+
